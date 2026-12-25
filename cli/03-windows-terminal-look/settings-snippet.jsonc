@@ -1,0 +1,47 @@
+// Windows Terminal の settings.json に足す部分だけを抜き出したもの
+// 開き方: Windows Terminal で Ctrl + Shift + ,
+// このファイルを丸ごと置き換えるのではなく、同じ名前の欄に書き足す
+
+{
+    "profiles": {
+        // defaults に書くと、全部のプロファイルに効く
+        "defaults": {
+            "font": {
+                "face": "JetBrainsMono Nerd Font"
+            },
+            "colorScheme": "Catppuccin Mocha",
+            "opacity": 85,
+            "useAcrylic": true,
+            "padding": "12"
+        }
+    },
+
+    // 配色の定義。schemes の配列に足す
+    // 値は Catppuccin 公式の Windows Terminal 用の配色と同じ（MIT ライセンス）
+    // https://github.com/catppuccin/windows-terminal
+    "schemes": [
+        {
+            "name": "Catppuccin Mocha",
+            "background": "#1E1E2E",
+            "foreground": "#CDD6F4",
+            "black": "#45475A",
+            "red": "#F38BA8",
+            "green": "#A6E3A1",
+            "yellow": "#F9E2AF",
+            "blue": "#89B4FA",
+            "purple": "#F5C2E7",
+            "cyan": "#94E2D5",
+            "white": "#BAC2DE",
+            "brightBlack": "#585B70",
+            "brightRed": "#F38BA8",
+            "brightGreen": "#A6E3A1",
+            "brightYellow": "#F9E2AF",
+            "brightBlue": "#89B4FA",
+            "brightPurple": "#F5C2E7",
+            "brightCyan": "#94E2D5",
+            "brightWhite": "#A6ADC8",
+            "cursorColor": "#F5E0DC",
+            "selectionBackground": "#585B70"
+        }
+    ]
+}
