@@ -1,0 +1,10 @@
+# ~/.config/starship.toml
+# 動画で変えた 2 か所。項目の一覧: https://starship.rs/config/
+
+# 時刻を出す（初期設定では出ない）
+[time]
+disabled = false
+
+# 入力位置の記号を、緑の矢印にする
+[character]
+success_symbol = "[➜](bold green)"
